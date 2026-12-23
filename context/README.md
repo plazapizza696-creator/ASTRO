@@ -13,6 +13,8 @@ Ambos sistemas leen y escriben aquí para mantenerse sincronizados.
 | [VIDEO-MANAGER.md](VIDEO-MANAGER.md) | Edición y gestión de contenido |
 | [FENIX.md](FENIX.md) | Sistema central — pendientes y coordinación |
 | [SKILLS-INSTALADAS.md](SKILLS-INSTALADAS.md) | Skills activas en Codex |
+| [GENIO-DROPSHIPPING.md](GENIO-DROPSHIPPING.md) | Curso Ecom Cursos (Rogelio Herrera) — productos, precios, umbrales, guiones |
+| [CODEX-MAP.md](CODEX-MAP.md) | Mapa completo de chats y tareas Codex |
 
 ## Cómo usar
 
